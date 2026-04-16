@@ -1,11 +1,27 @@
-<div align="center">
+# FloodGuard AI: Time-Series Flood Demand Prediction
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+## Project Overview
+This project demonstrates the application of Deep Learning, specifically **Long Short-Term Memory (LSTM)** networks, for predicting flood demand and water levels based on multi-variate time-series data.
 
-  <h1>Built with AI Studio</h2>
+## Key Features
+- **LSTM Forecasting Engine**: Captures non-linear temporal dependencies in hydrological data.
+- **Interactive Dashboard**: Real-time visualization of historical vs. predicted water levels.
+- **Hyperparameter Tuning**: Simulate the effect of learning rates and lookback windows on model performance.
+- **AI Insights**: Integrated Gemini AI to provide technical analysis of the model architecture.
+- **Professional UI**: Built with React, Tailwind CSS, and Recharts for a production-grade experience.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Technical Stack
+- **Frontend**: React 19, TypeScript, Vite
+- **Styling**: Tailwind CSS 4
+- **Animations**: Framer Motion
+- **Charts**: Recharts
+- **AI**: Google Gemini API (@google/genai)
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## How to Run
+1. Ensure `GEMINI_API_KEY` is set in your environment.
+2. Run `npm install` to install dependencies.
+3. Run `npm run dev` to start the development server.
+4. Open the provided URL to interact with the dashboard.
 
-</div>
+## Methodology
+The model uses a stacked LSTM architecture with Dropout regularization. It processes features such as Rainfall Intensity, River Level, and Soil Moisture to predict future flood risks.

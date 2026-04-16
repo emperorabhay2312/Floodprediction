@@ -1,0 +1,6 @@
+{
+  "name": "FloodGuard: LSTM Time-Series Prediction",
+  "description": "A university-level project demonstrating flood demand prediction using Long Short-Term Memory (LSTM) neural networks for time-series forecasting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

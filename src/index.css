@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --color-theme-bg: #f0f2f5;
+  --color-theme-card: #ffffff;
+  --color-theme-border: #e2e8f0;
+  --color-theme-primary: #2563eb;
+  --color-theme-text-main: #0f172a;
+  --color-theme-text-muted: #64748b;
+  --color-theme-text-label: #94a3b8;
+}
+
+@layer base {
+  body {
+    @apply bg-theme-bg text-theme-text-main antialiased;
+  }
+}
